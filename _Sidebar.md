@@ -1,5 +1,5 @@
 **Configs:**
 
 - Basic Config
-- Maps
-- Multi Type Bodies
+- Map Usage
+- Coordinate Usage
