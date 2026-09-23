@@ -1,9 +1,3 @@
-Welcome to the Liquid-Utilities wiki!
+Welcome to the Liquid Utilities (LU for short) wiki!
 
-This wiki will expand as more features grow. Here are all the page(s):
-
-**Configs:**
-
-- Basic Config
-- Maps
-- Multi Type Bodies
+This wiki will expand as more features grow. Check the sidebar (right side) for all the pages and information on how to make a proper config that uses LU.
