@@ -11,7 +11,6 @@ If you're not using a map (still good even if you are using a map), it's best to
 The most basic config for LU looks like this:
 
 ```
-
 LiquidUtilities
 {
   Body
@@ -26,7 +25,6 @@ LiquidUtilities
     }
   }
 }
-
 ```
 
 Here's what everything does:
@@ -50,7 +48,6 @@ In Liquid's Module, here's what everything does:
 In the configs, to add a map, it is really simple. Here's an example:
 
 ```
-
 LiquidUtilities
 {
     Body
@@ -78,7 +75,6 @@ LiquidUtilities
         }
     }
 }
-
 ```
 
 The `Liquid` module just goes under a `Map` module instead of `Body`. Overall the same, just at the top, in the `Map` module. You MUST have a `texture = path\to\map.png` for it to work.
@@ -92,7 +88,6 @@ Like the basic config, you can have multiple `Liquid`'s in a `Map`
 Basically, you can use coordinates instead of maps, it is harder, but an alternative incase you don't want to use maps.
 
 ```
-
 LiquidUtilities
 {
   Body
@@ -110,7 +105,6 @@ LiquidUtilities
     }
   }
 }
-
 ```
 
 Here's what the different things do (as compared to the base config):
