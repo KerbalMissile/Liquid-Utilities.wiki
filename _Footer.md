@@ -1,0 +1,1 @@
+If you need help, feel free to DM or ping me (in any KSP-related server) on Discord. My username is **kerbalmissile**.
